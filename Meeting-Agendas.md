@@ -1,0 +1,23 @@
+# 9/25/24 Agenda
+## When: 
+
+Wednesday Sep 24, 2024 from 7-8pm over Team E Discord Voice Channel 
+
+## Things to discuss:
+
+### Saturday Scrum Review:
+
+See if there is a time for a short (15-30) minute meeting on Saturday to do a Scrum review together
+
+Problem Statement Assignment:
+
+Look over the problem statements that we made on our meeting 9/22. Discuss potential changes and finalize before submitting
+
+### GitHub:
+
+Discuss format of GitHub pages (any recommendations for changes; is it easy to navigate and understand?)
+
+### Our Project:
+
+Discuss the feedback I, Brianna, got from Dr. Greg on 9/23 for our project idea (human Tamagotchi) during his office hours
+
