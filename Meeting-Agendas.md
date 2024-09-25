@@ -9,7 +9,7 @@ Wednesday Sep 24, 2024 from 7-8pm over Team E Discord Voice Channel
 
 See if there is a time for a short (15-30) minute meeting on Saturday to do a Scrum review together
 
-Problem Statement Assignment:
+### Problem Statement Assignment:
 
 Look over the problem statements that we made on our meeting 9/22. Discuss potential changes and finalize before submitting
 
