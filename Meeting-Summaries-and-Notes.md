@@ -19,3 +19,30 @@
 ## Next Steps:
 -Meet soon to discuss potential Saturday scrum review (15-30 minutes or so) 
 
+***
+***
+
+# 9/25 Workshop/Scrum Review
+
+## Attendees: 
+-Sarah Turmel 
+
+-Roisin Rumsey 
+
+-Emily Scott 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+## Notes:
+
+-Discussed and submitted Project: Design you Team
+
+-Formatting for Git is easily navigable and understandable for team members
+
+-Everyone can access necessary documents
+
+## Next Steps:
+
+-Meet Sunday (9/29) to get work on Deliverable 0 started and distribute work load among group members
