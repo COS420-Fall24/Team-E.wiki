@@ -19,5 +19,5 @@ Discuss format of GitHub pages (any recommendations for changes; is it easy to n
 
 ### Our Project:
 
-Discuss the feedback I, Brianna, got from Dr. Greg on 9/23 for our project idea (human Tamagotchi) during his office hours
+Discuss the feedback I, Brianna, got from Dr. Greg on 9/23 for our project idea (human Tamagotchi) during their office hours
 
