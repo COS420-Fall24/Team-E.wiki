@@ -21,3 +21,26 @@ Discuss format of GitHub pages (any recommendations for changes; is it easy to n
 
 Discuss the feedback I, Brianna, got from Dr. Greg on 9/23 for our project idea (human Tamagotchi) during their office hours
 
+***
+
+# 9/29/24 Agenda
+
+## When: 
+
+Sunday Sep 29, 2024 from 1-2pm over Team E Discord Voice Channel 
+
+## Things to discuss:
+
+### Deliverable 0:
+
+-Assign tasks/issues to members
+
+-Review feedback for problem statements
+
+-Discuss and assign due dates for the tasks
+
+### Saturday Scrum Review Meet Time:
+
+Figure out what time works best on Saturday for a Scrum Review
+
+
