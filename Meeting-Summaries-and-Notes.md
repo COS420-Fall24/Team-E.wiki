@@ -46,3 +46,40 @@
 ## Next Steps:
 
 -Meet Sunday (9/29) to get work on Deliverable 0 started and distribute work load among group members
+
+*** 
+***
+
+# 9/29 Scrum Kickoff
+
+## Attendees: 
+
+-Roisin Rumsey 
+
+-Emily Scott 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+## Notes:
+
+-11:00 AM Scrum Reviews Scheduled Weekly on Saturdays
+
+-Assigned tasks/issues to team members; approved by each member
+
+     -Aim to finish written tasks by Tuesday the first 
+
+     -Aim to finish quality checking by Wednesday the second
+
+-**Contact the group if you are falling behind and need help with your tasks**
+
+## Next Steps:
+
+-Meet Wednesday October second to discuss status of assignment
+
+     -Tie up any loose ends
+
+     -Do a finished doc ‘quality check’ (quick look through) as a group
+
+-Come up with a name for our app
