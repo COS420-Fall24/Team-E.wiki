@@ -1,7 +1,7 @@
 # 9/25/24 Agenda
 ## When: 
 
-Wednesday Sep 24, 2024 from 7-8pm over Team E Discord Voice Channel 
+Wednesday, Sep 24 2024 from 7-8pm over Team E Discord Voice Channel 
 
 ## Things to discuss:
 
@@ -27,7 +27,7 @@ Discuss the feedback I, Brianna, got from Dr. Greg on 9/23 for our project idea 
 
 ## When: 
 
-Sunday Sep 29, 2024 from 1-2pm over Team E Discord Voice Channel 
+Sunday, Sep 29 2024 from 1-2pm over Team E Discord Voice Channel 
 
 ## Things to discuss:
 
@@ -43,4 +43,20 @@ Sunday Sep 29, 2024 from 1-2pm over Team E Discord Voice Channel
 
 Figure out what time works best on Saturday for a Scrum Review
 
+***
 
+# 10/02/24 Agenda
+
+## When:
+
+Wednesday, Oct 02 1024 from 7-8pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+### Deliverable 0
+
+-Review current progress on Deliverable tasks
+
+-Discuss any concerns there may be
+
+-Look over the deliverable again before submitting if finished
