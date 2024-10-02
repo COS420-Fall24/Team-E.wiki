@@ -83,3 +83,31 @@
      -Do a finished doc ‘quality check’ (quick look through) as a group
 
 -Come up with a name for our app
+
+***
+***
+
+# 10/02 Workshop/Scrum Review
+
+## Attendees: 
+-Sarah Turmel 
+
+-Roisin Rumsey 
+
+-Emily Scott 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+## Notes:
+
+-Discussed and submitted Deliverable 0
+
+-Discussed good comments for resolving issues (eg Emily’s comments)
+
+## Next Steps:
+
+-Create Tentative Task Assignments for Saturday
+
+-Meet next Sunday to organize and Discuss Deliverable 1; then start working on it
