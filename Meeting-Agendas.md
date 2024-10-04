@@ -49,7 +49,7 @@ Figure out what time works best on Saturday for a Scrum Review
 
 ## When:
 
-Wednesday, Oct 02 1024 from 7-8pm over Team E Discord Voice Channel
+Wednesday, Oct 02 2024 from 7-8pm over Team E Discord Voice Channel
 
 ## Things to Discuss:
 
@@ -60,3 +60,17 @@ Wednesday, Oct 02 1024 from 7-8pm over Team E Discord Voice Channel
 -Discuss any concerns there may be
 
 -Look over the deliverable again before submitting if finished
+
+***
+
+# 10/05/24 Agenda
+
+## When:
+
+Saturday, Oct 05 2024 from 11-11:30am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+### Deliverable 1
+
+-Assign tasks/issues to members
