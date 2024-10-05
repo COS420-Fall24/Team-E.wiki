@@ -111,3 +111,27 @@
 -Create Tentative Task Assignments for Saturday
 
 -Meet next Sunday to organize and Discuss Deliverable 1; then start working on it
+
+
+*** 
+***
+
+# 10/05 Scrum Kickoff
+
+## Attendees: 
+
+-Roisin Rumsey 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+## Notes:
+
+-Discussed and assigned deliverable 0 tasks
+
+## Next Steps:
+
+-Meet tomorrow (Sunday 10/6) for work time (focus on implementation and UI mockup)
+
+-Message Dr. Greg to ask them for feedback
