@@ -135,3 +135,33 @@
 -Meet tomorrow (Sunday 10/6) for work time (focus on implementation and UI mockup)
 
 -Message Dr. Greg to ask them for feedback
+
+
+*** 
+***
+
+# 10/06 Work Meeting
+
+## Attendees: 
+
+-Roisin Rumsey 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+-Sarah Turmel 
+
+-Emily Scott
+
+## Notes:
+
+-Worked on Deliverable 1
+
+-Distributed any remaining tasks
+
+## Next Steps:
+
+-Continue working individually on your assignments
+
+-Meet Wednesday 10/9 for a Scrum Review
