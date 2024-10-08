@@ -74,3 +74,37 @@ Saturday, Oct 05 2024 from 11-11:30am over Team E Discord Voice Channel
 ### Deliverable 1
 
 -Assign tasks/issues to members
+
+***
+
+# 10/06/24 Agenda
+
+## When:
+
+Sunday, October 06 2024 from 1-2pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+### Deliverable 1
+
+-Start Work on Deliverable 1
+
+-Discuss coding implementation and UI model
+
+-All become editors on GitHub
+
+***
+
+# 10/09/24 Agenda
+
+## When:
+
+Wednesday, October 09 2024 from 7-8pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+### Deliverable 1:
+
+-Do the Scrum Review Document
+
+-Look over Deliverable 1 and Submit
