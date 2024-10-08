@@ -105,6 +105,8 @@ Wednesday, October 09 2024 from 7-8pm over Team E Discord Voice Channel
 
 ### Deliverable 1:
 
+-Organize Requirements Into the SRS Document
+
 -Do the Scrum Review Document
 
 -Look over Deliverable 1 and Submit
