@@ -82,7 +82,7 @@
 
      -Do a finished doc ‘quality check’ (quick look through) as a group
 
--Come up with a name for our app
+-Come up with a name for our ap p
 
 ***
 ***
@@ -165,3 +165,33 @@
 -Continue working individually on your assignments
 
 -Meet Wednesday 10/9 for a Scrum Review
+
+***
+***
+
+## Attendees: 
+
+-Roisin Rumsey 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+-Sarah Turmel 
+
+-Emily Scott
+
+## Notes:
+
+-Deliverable 1
+
+      -Looked over the assignment as a final review
+
+      -Formatted requirements in the SRS document
+
+      -Did the Scrum Review Document and put a new task into Kanban from it
+
+
+## Next Steps:
+
+-Meet Saturday 10/11 for Deliverable 2 Scrum Kickoff
