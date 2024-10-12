@@ -110,3 +110,17 @@ Wednesday, October 09 2024 from 7-8pm over Team E Discord Voice Channel
 -Do the Scrum Review Document
 
 -Look over Deliverable 1 and Submit
+
+***
+
+# 10/12/24 Agenda
+
+## When:
+
+Saturday, Oct 12 2024 from 11-11:30am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+### Deliverable 2
+
+-Assign tasks/issues to members
