@@ -124,3 +124,21 @@ Saturday, Oct 12 2024 from 11-11:30am over Team E Discord Voice Channel
 ### Deliverable 2
 
 -Assign tasks/issues to members
+
+***
+
+# 10/12/24 Agenda
+
+## When:
+
+Sunday, Oct 13 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+### Deliverable 2
+
+-Further discuss the tasks that were assigned
+
+-Get started on working on Deliverable 2
+
+-Potentially Discuss split of app development tasks for this deliverable
