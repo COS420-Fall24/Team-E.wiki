@@ -127,7 +127,7 @@ Saturday, Oct 12 2024 from 11-11:30am over Team E Discord Voice Channel
 
 ***
 
-# 10/12/24 Agenda
+# 10/13/24 Agenda
 
 ## When:
 
