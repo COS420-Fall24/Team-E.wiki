@@ -195,3 +195,26 @@
 ## Next Steps:
 
 -Meet Saturday 10/11 for Deliverable 2 Scrum Kickoff
+
+***
+***
+
+## Attendees: 
+
+-Roisin Rumsey 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+-Sarah Turmel 
+
+-Emily Scott
+
+## Notes:
+
+-Discussed and assigned deliverable 2 tasks
+
+## Next Steps:
+
+-Meet tomorrow (Sunday 10/13) for work time and further task discussion
