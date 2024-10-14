@@ -199,6 +199,8 @@
 ***
 ***
 
+# 10/12 Scrum Kickoff Notes 
+
 ## Attendees: 
 
 -Roisin Rumsey 
@@ -218,3 +220,26 @@
 ## Next Steps:
 
 -Meet tomorrow (Sunday 10/13) for work time and further task discussion
+
+***
+***
+
+# 10/13 Workshop Meeting Notes
+
+## Attendees
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+## Notes:
+
+-Discussed and looked at progress on UI code implementation
+
+## Next Steps:
+
+-Continue work on Deliverable 2
+
+-Discuss Progress on Code Implementation
