@@ -141,4 +141,18 @@ Sunday, Oct 13 2024 from 1-2 pm over Team E Discord Voice Channel
 
 -Get started on working on Deliverable 2
 
--Potentially Discuss split of app development tasks for this deliverable
+-Discuss potential split of app development tasks for this deliverable
+
+***
+
+# 10/16/24 Agenda
+
+## When:
+
+Wednesday, Oct 16 2024 from 7-8 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Check-in for Deliverable 2 progress
+
+-Discuss current progress and next steps on Implementation
