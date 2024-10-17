@@ -243,3 +243,42 @@
 -Continue work on Deliverable 2
 
 -Discuss Progress on Code Implementation
+
+***
+***
+
+# 10/17 Workshop Meeting Notes 
+
+## Attendees: 
+
+-Roisin Rumsey 
+
+-Brianna Gannett 
+
+-Dean Hauser
+
+-Sarah Turmel 
+
+-Emily Scott
+
+## Notes:
+
+### General:
+
+-Everyone is on track; no major unaddressed concerns
+
+### Designer Specific:
+
+-Potential UI Mockups to be added to the SRS: sleep log, avatar customization page
+
+### Developer Specific:
+
+-Meet at some point (Sunday) to discuss the organization and direction of the implementation
+
+## Next Steps:
+
+-Do Scrum Review Doc Sunday (10/20)
+
+-Change the app implementation to act properly as a website
+
+-Continue work on Deliverable 2
