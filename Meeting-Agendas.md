@@ -168,3 +168,17 @@ Saturday, Oct 19 2024 from 11-11:30 am over Team E Discord Voice Channel
 ## Things to Discuss:
 
 -Check-in on Deliverable 2 Progress and potential concerns
+
+***
+
+# 10/20/24 Agenda
+
+## When:
+
+Sunday, Oct 20 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss
+
+-Do the Scrum Retrospective Document
+
+-Developers meet and discuss direction and organization for implementation
