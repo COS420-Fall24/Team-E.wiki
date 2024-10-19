@@ -156,3 +156,15 @@ Wednesday, Oct 16 2024 from 7-8 pm over Team E Discord Voice Channel
 -Check-in for Deliverable 2 progress
 
 -Discuss current progress and next steps on Implementation
+
+***
+
+# 10/19/24 Agenda
+
+## When: 
+
+Saturday, Oct 19 2024 from 11-11:30 am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Check-in on Deliverable 2 Progress and potential concerns
