@@ -282,3 +282,28 @@
 -Change the app implementation to act properly as a website
 
 -Continue work on Deliverable 2
+
+***
+***
+
+# 10/19/24 Meeting Notes
+
+## Attendees:
+
+-Roisin Rumsey
+
+-Brianna Gannett
+
+-Emily Scott
+
+## Notes:
+
+-Documentation Progress is going well; no concerns
+
+-People are nervous about progress on Implementation (Devs will meet Sunday?)
+
+-Srs document version numbers will go with deliverable # (first revision this time was 2.0 for Deliverable 2)
+
+-Remember to properly format your issues in the kanban board (include copy-pasted rubric information from the Deliverable)
+
+-Remember to move your issues through the Kanban board while working through them
