@@ -307,3 +307,30 @@
 -Remember to properly format your issues in the kanban board (include copy-pasted rubric information from the Deliverable)
 
 -Remember to move your issues through the Kanban board while working through them
+
+***
+***
+
+# 10/20/24 Meeting Notes
+
+## Attendees:
+
+-Roisin Rumsey
+
+-Brianna Gannett
+
+-Sarah Turmel
+
+-Emily Scott
+
+-Dean Hauser
+
+## Notes:
+
+-Sleep tracker will have to be user input at the moment
+
+     Consider eventually making importing from other application data available
+
+-Deliverable is on track to finish
+
+-No major concerns
