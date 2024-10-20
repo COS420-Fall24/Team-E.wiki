@@ -327,6 +327,8 @@
 
 ## Notes:
 
+-Completed Scrum Review
+
 -Sleep tracker will have to be user input at the moment
 
      Consider eventually making importing from other application data available
@@ -334,3 +336,7 @@
 -Deliverable is on track to finish
 
 -No major concerns
+
+## Next Steps:
+
+-Submit Deliverable 2
