@@ -182,3 +182,15 @@ Sunday, Oct 20 2024 from 1-2 pm over Team E Discord Voice Channel
 -Do the Scrum Retrospective Document
 
 -Developers meet and discuss direction and organization for implementation
+
+***
+
+# 10/22/24
+
+## When:
+
+Wednesday, Oct 22 2024 from 7-8 pm over Team E Discord Voice Channel
+
+## Things to Discuss
+
+-Scrum Kickoff (delegate and discuss tasks for Deliverable 3)
