@@ -194,3 +194,5 @@ Wednesday, Oct 22 2024 from 7-8 pm over Team E Discord Voice Channel
 ## Things to Discuss
 
 -Scrum Kickoff (delegate and discuss tasks for Deliverable 3)
+
+-Development Meetings? (should workshop meetings be focused on development)
