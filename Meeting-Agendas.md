@@ -207,6 +207,6 @@ Saturday, Oct 26 2024 from 11:00-11:30 am over Team E Discord Voice Channel
 
 ## Things to Discuss - Developers Only??
 
--Discuss implementation
+-Discuss the implementation for the current deliverable
 
 -If there is no feedback from Dr. Greg yet, message them over Discord
