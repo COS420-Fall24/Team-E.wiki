@@ -196,3 +196,17 @@ Wednesday, Oct 22 2024 from 7-8 pm over Team E Discord Voice Channel
 -Scrum Kickoff (delegate and discuss tasks for Deliverable 3)
 
 -Development Meetings? (should workshop meetings be focused on development)
+
+***
+
+# 10/26/24
+
+## When:
+
+Saturday, Oct 26 2024 from 11:00-11:30 am over Team E Discord Voice Channel
+
+## Things to Discuss - Developers Only??
+
+-Discuss implementation
+
+-If there is no feedback from Dr. Greg yet, message them over Discord
