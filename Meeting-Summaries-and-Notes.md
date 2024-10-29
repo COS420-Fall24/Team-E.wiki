@@ -340,3 +340,78 @@
 ## Next Steps:
 
 -Submit Deliverable 2
+
+***
+***
+
+# 10/23/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Sarah Turmel
+
+-Emily Scott
+
+-Dean Hauser
+
+## Notes:
+
+-Delegated Tasks for Deliverable 3
+
+## Next Steps:
+
+-Put tasks in the Kanban Board
+
+-Start work on Deliverable 3 once feedback is received
+
+***
+***
+
+# 10/26/24 Meeting Notes
+
+## Attendees:
+
+-Sarah Turmel
+
+-Emily Scott
+
+-Dean Hauser
+
+## Notes:
+
+-Implementation was discussed by Developers
+
+-Devs split implementation tasks up
+
+## Next Steps:
+
+-Continue to work on Implementation for Deliverable 3
+
+***
+***
+
+# 10/27/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Sarah Turmel
+
+-Emily Scott
+
+-Dean Hauser
+
+## Notes:
+
+-Messaged Dr. Greg to inquire about feedback
+
+-Discussed implementation
+
+## Next Steps:
+
+-Start work on Deliverable 3 documentation once feedback is received
+
+-Continue work on Deliverable 3 implementation
