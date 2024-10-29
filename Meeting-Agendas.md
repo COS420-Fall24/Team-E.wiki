@@ -210,3 +210,35 @@ Saturday, Oct 26 2024 from 11:00-11:30 am over Team E Discord Voice Channel
 -Discuss the implementation for the current deliverable
 
 -If there is no feedback from Dr. Greg yet, message them over Discord
+
+***
+
+# 10/27/24
+
+## When: 
+
+Sunday, Oct 27 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss
+
+-Check-in for Deliverable 3 so far
+
+-Discuss concerns with tasks
+
+-Discuss Implementation plan
+
+***
+
+# 10/30/24
+
+## When 
+
+Wednesday, Oct 30 2024 from 7-8 pm over Team E Discord Voice Channel
+
+## Things to Discuss
+
+-Check-in for Deliverable 3 Progress
+
+-Discuss any concerns
+
+-Discuss Current Progress on Implementation
