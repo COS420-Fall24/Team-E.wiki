@@ -415,3 +415,30 @@
 -Start work on Deliverable 3 documentation once feedback is received
 
 -Continue work on Deliverable 3 implementation
+
+***
+***
+
+# 10/30/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Emily Scott
+
+-Sarah Turmel
+
+## Notes:
+
+-We will do usability testing (Emily will handle it when she has time; if something comes up she can pass it off)
+
+-Implementation is going well; progress is being made and implementation is going smoothly
+
+     Implementation should be finished by the 8th of November to give enough time to record the current implementation video
+
+-There are slight concerns about continuous integration and the domain model being difficult
+
+## Next Steps:
+
+-Continue work on Deliverable 3
