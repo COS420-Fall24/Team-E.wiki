@@ -242,3 +242,17 @@ Wednesday, Oct 30 2024 from 7-8 pm over Team E Discord Voice Channel
 -Discuss any concerns
 
 -Discuss Current Progress on Implementation
+
+***
+
+# 11/02/24
+
+## When
+
+Saturday, Nov 1 2024 from 11-11:30 am over Team E Discord Voice Channel
+
+## Things to Discuss
+
+-Check-in on progress on Deliverable 3 and implementation
+
+-Discuss any concerns
