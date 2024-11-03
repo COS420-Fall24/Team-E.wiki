@@ -446,6 +446,8 @@
 ***
 ***
 
+# 11/02/24 Meeting Notes
+
 ## Attendees:
 
 -Brianna Gannett
@@ -463,6 +465,40 @@
 -We'll wait for CI until we learn about it in class
 
 -No major concerns
+
+## Next Steps:
+
+-Continue work on Deliverable 3
+
+***
+***
+
+# 11/03/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Dean Hauser
+
+-Emily Scott
+
+-Sarah Turmel
+
+## Notes:
+
+-No major concerns
+
+-Implementation is going well (registration and homepage looking good; task page to be started)
+
+-Backend Dev:
+
+     -Roisin has experience with firebase; potential meeting between Emily and Roisin to discuss it 
+
+     -Dean has experience with non-firebase backend; potential meeting between Emily and Dean for that 
+
 
 ## Next Steps:
 
