@@ -185,7 +185,7 @@ Sunday, Oct 20 2024 from 1-2 pm over Team E Discord Voice Channel
 
 ***
 
-# 10/22/24
+# 10/22/24 Agenda
 
 ## When:
 
@@ -199,7 +199,7 @@ Wednesday, Oct 22 2024 from 7-8 pm over Team E Discord Voice Channel
 
 ***
 
-# 10/26/24
+# 10/26/24 Agenda
 
 ## When:
 
@@ -213,7 +213,7 @@ Saturday, Oct 26 2024 from 11:00-11:30 am over Team E Discord Voice Channel
 
 ***
 
-# 10/27/24
+# 10/27/24 Agenda
 
 ## When: 
 
@@ -229,7 +229,7 @@ Sunday, Oct 27 2024 from 1-2 pm over Team E Discord Voice Channel
 
 ***
 
-# 10/30/24
+# 10/30/24 Agenda
 
 ## When:
 
@@ -245,7 +245,7 @@ Wednesday, Oct 30 2024 from 7-8 pm over Team E Discord Voice Channel
 
 ***
 
-# 11/02/24
+# 11/02/24 Agenda
 
 ## When:
 
@@ -259,7 +259,7 @@ Saturday, Nov 2 2024 from 11-11:30 am over Team E Discord Voice Channel
 
 ***
 
-# 11/03/24
+# 11/03/24 Agenda
 
 ## When:
 
