@@ -231,7 +231,7 @@ Sunday, Oct 27 2024 from 1-2 pm over Team E Discord Voice Channel
 
 # 10/30/24
 
-## When 
+## When:
 
 Wednesday, Oct 30 2024 from 7-8 pm over Team E Discord Voice Channel
 
@@ -247,12 +247,26 @@ Wednesday, Oct 30 2024 from 7-8 pm over Team E Discord Voice Channel
 
 # 11/02/24
 
-## When
+## When:
 
-Saturday, Nov 1 2024 from 11-11:30 am over Team E Discord Voice Channel
+Saturday, Nov 2 2024 from 11-11:30 am over Team E Discord Voice Channel
 
 ## Things to Discuss
 
 -Check-in on progress on Deliverable 3 and implementation
 
 -Discuss any concerns
+
+***
+
+# 11/03/24
+
+## When:
+
+Sunday, Nov 3 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Check-in on progress on Deliverable 3 documentation and implementation
+
+-Concerns?
