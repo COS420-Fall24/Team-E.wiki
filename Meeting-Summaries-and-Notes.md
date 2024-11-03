@@ -442,3 +442,28 @@
 ## Next Steps:
 
 -Continue work on Deliverable 3
+
+***
+***
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Dean Hauser
+
+-Emily Scott
+
+-Sarah Turmel
+
+## Notes:
+
+-We'll wait for CI until we learn about it in class
+
+-No major concerns
+
+## Next Steps:
+
+-Continue work on Deliverable 3
