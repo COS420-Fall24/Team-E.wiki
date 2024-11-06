@@ -270,3 +270,19 @@ Sunday, Nov 3 2024 from 1-2 pm over Team E Discord Voice Channel
 -Check-in on progress on Deliverable 3 documentation and implementation
 
 -Concerns?
+
+***
+
+# 11/06/24 Agenda
+
+## When: 
+
+Wednesday, Nov 6 2024 from 7-8 om over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Check progress for Deliverable 3
+
+-Discuss Continous Integration (do it tomorrow night?)
+
+-Any concerns?
