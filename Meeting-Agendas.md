@@ -302,3 +302,17 @@ Saturday, Nov 9 2024 at 11 am over Team E Discord Voice Channel
 -Check-in for documentation progress
 
 -Discuss concerns
+
+***
+
+# 11/10/24 Agenda
+
+## When:
+
+Sunday, Nov 10 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Do Scrum review document for Deliverable 3
+
+-Final Check on Deliverable 3 Progress before submission
