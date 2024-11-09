@@ -286,3 +286,19 @@ Wednesday, Nov 6 2024 from 7-8 om over Team E Discord Voice Channel
 -Discuss Continous Integration (do it tomorrow night?)
 
 -Any concerns?
+
+***
+
+# 11/09/24 Agenda
+
+## When:
+
+Saturday, Nov 9 2024 at 11 am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Make sure all implementation has finished and has been pushed
+
+-Check-in for documentation progress
+
+-Discuss concerns
