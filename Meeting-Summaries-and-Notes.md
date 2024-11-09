@@ -503,3 +503,48 @@
 ## Next Steps:
 
 -Continue work on Deliverable 3
+
+
+***
+***
+
+# 11/06/24 Meeting Notes
+
+## Attendees: 
+
+-Roisin Rumsey
+
+-Sarah Turmel
+
+-Emily Scott
+
+-Dean Hauser
+
+***
+***
+
+# 11/09/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Sarah Turmel
+
+-Emily Scott
+
+## Notes:
+
+-We have to slightly modify the code to properly make components router components
+
+-Everything seems to be going fine; should be done by tomorrow
+
+-Usability Testing was started
+     Feedback was received for UI mockups from users
+
+
+## Next Steps:
+
+-Do Scrum Review document at tomorrows (Sunday Nov 10) meeting
