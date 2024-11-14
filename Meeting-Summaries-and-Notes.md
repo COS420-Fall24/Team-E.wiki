@@ -548,3 +548,27 @@
 ## Next Steps:
 
 -Do Scrum Review document at tomorrows (Sunday Nov 10) meeting
+
+
+***
+***
+
+# 11/13/24 Meeting Agenda
+
+## Attendees: 
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Sarah Turmel
+
+-Emily Scott
+
+## Notes: 
+
+-Tasks are assigned well
+
+## Next Steps:
+
+-Begin work on Deliverable 4 after receiving feedback from Dr. Greg
