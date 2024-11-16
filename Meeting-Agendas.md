@@ -328,3 +328,15 @@ Wednesday, Nov 13 2024 from 7-8 pm over Team E Discord Voice Channel
 ## Things to Discuss:
 
 -scrum kickoff (Look over Deliverable 4 task assignments)
+
+***
+
+# 11/16/24 Agenda
+
+## When:
+
+Saturday, Nov 16 2024 from 11-12 am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Scope Meeting with Dr. Greg
