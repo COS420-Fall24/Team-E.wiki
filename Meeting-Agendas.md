@@ -340,3 +340,19 @@ Saturday, Nov 16 2024 from 11-12 am over Team E Discord Voice Channel
 ## Things to Discuss:
 
 -Scope Meeting with Dr. Greg (link to scope meeting doc: [Scoping Doc (Dev. 4)](https://docs.google.com/document/d/1IFiubU2l_qLEhidZFyEn8U7R75XV0fmbnJ0BtU_qDf8/edit?tab=t.0#heading=h.dlpzbuaiq4ns))
+
+***
+
+# 11/17/24 Agenda
+
+## When:
+
+Sunday, Nov 17 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-progress on deliverable 4
+
+-any concerns
+
+-pair programming meeting set-ups
