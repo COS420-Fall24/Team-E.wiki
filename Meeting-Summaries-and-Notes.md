@@ -553,7 +553,7 @@
 ***
 ***
 
-# 11/13/24 Meeting Agenda
+# 11/13/24 Meeting Notes
 
 ## Attendees: 
 
@@ -572,3 +572,55 @@
 ## Next Steps:
 
 -Begin work on Deliverable 4 after receiving feedback from Dr. Greg
+
+***
+***
+
+# 11/16/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+-Sarah Turmel
+
+-Dean Hauser
+
+-Dr. Greg (woo)
+
+## Notes:
+
+-Scoping meeting went well
+
+-Current idea of scope is good
+
+## Next Steps:
+
+-Begin work on deliverable 4
+
+***
+***
+
+# 11/17/24 Meeting Notes
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+-Sarah Turmel
+
+## Notes:
+
+-No major concerns for deliverable 4
+
+-Dean's code failed to build so we looked through it
+
+## Next Steps:
+
+-Dean, Emily, and Sarah meeting on Tuesday Nov 19 to discuss the code and debug if necessary
