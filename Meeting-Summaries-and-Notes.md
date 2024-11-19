@@ -624,3 +624,30 @@
 ## Next Steps:
 
 -Dean, Emily, and Sarah meeting on Tuesday Nov 19 to discuss the code and debug if necessary
+
+***
+***
+
+# 11/19/24 Firebase Meeting Summary
+
+## Attendees:
+
+-Roisin Rumsey 
+
+-Emily Scott
+
+-Dean Hauser
+
+## Notes:
+
+-Link for Firebase database shared
+
+-Addressed confirm password issue
+
+     -Added variables and checkPasswords function
+
+-Addressed page navigation issues
+
+-Fixed minor bugs on modal
+
+     -Created open and close modal functions
