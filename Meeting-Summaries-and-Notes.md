@@ -651,3 +651,13 @@
 -Fixed minor bugs on modal
 
      -Created open and close modal functions
+
+## Next Steps:
+
+-Emily - implement task backend
+
+     -Task variables can be saved in firebase
+
+-Roisin - task frontend
+
+-Dean - avatar and backend assist
