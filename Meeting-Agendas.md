@@ -356,3 +356,17 @@ Sunday, Nov 17 2024 from 1-2 pm over Team E Discord Voice Channel
 -any concerns
 
 -pair programming meeting set-ups
+
+***
+
+# 11/20/24 Agenda
+
+## When:
+
+Wednesday, Nov 20 2024 from 7-8 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Discussion with Dr. Greg
+
+-Deliverable 4 check-in
