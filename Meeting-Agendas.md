@@ -369,4 +369,4 @@ Wednesday, Nov 20 2024 from 7-8 pm over Team E Discord Voice Channel
 
 -Discussion with Dr. Greg
 
--Deliverable 4 check-in
+-Discuss New Tasks Assignments
