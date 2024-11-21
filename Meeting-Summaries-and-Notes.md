@@ -661,3 +661,44 @@
 -Roisin - task frontend
 
 -Dean - avatar and backend assist
+
+***
+***
+
+# 11/20/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+-Sarah Turmel
+
+-Dean Hauser
+
+## Notes:
+
+-Reworked Tasks are good
+
+-Due dates have been changed slightly to reflect the remaining time
+
+-Deliverable 5 meetings over Thanksgiving break were discussed
+
+     -Scrum Kickoff will occur as usual (Wednesday, Nov 27 @ 7pm)
+
+          -Pair programming for Dev. 5 will be scheduled here as well
+
+     -Meetings on the weekend that usually act as check-ins and workshops will be asynchronous due to travel conflicts
+
+          -Communication will be kept up through the discord chat
+
+          -Meeting times could work as potential pair programming sessions
+
+## Next Steps:
+
+-Continue Work on Deliverable 4
+
+-Meet Saturday (11/23) for check-in on Dev. 4 progress
