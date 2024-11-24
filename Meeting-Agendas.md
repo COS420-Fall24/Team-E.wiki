@@ -370,3 +370,31 @@ Wednesday, Nov 20 2024 from 7-8 pm over Team E Discord Voice Channel
 -Discussion with Dr. Greg
 
 -Discuss New Tasks Assignments
+
+***
+
+# 11/23/24 Agenda
+
+## When:
+
+Saturday, Nov 23 2024 at 11 am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-check-in for deliverable 4
+
+***
+
+# 11/24/24 Agenda
+
+## When:
+
+Sunday, Nov 24 2024 from 1-2 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-detailed class design diagram document organization
+
+-domain model feedback (nothing needed to be changed??)
+
+-do sprint review for Deliverable 4
