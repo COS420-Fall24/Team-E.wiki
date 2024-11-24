@@ -702,3 +702,32 @@
 -Continue Work on Deliverable 4
 
 -Meet Saturday (11/23) for check-in on Dev. 4 progress
+
+***
+***
+
+# 11/23/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+-Sarah Turmel
+
+-Dean Hauser
+
+## Notes:
+
+-progress on deliverable 4 is going well
+
+-worked together on detailed designs as well as discussed implementation issues
+
+## Next Steps:
+
+-continue work on deliverable 4
+
+-meet Sunday Nov 24 for scrum review
