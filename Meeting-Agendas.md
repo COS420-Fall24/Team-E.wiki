@@ -398,3 +398,17 @@ Sunday, Nov 24 2024 from 1-2 pm over Team E Discord Voice Channel
 -domain model feedback (nothing needed to be changed??)
 
 -do sprint review for Deliverable 4
+
+***
+
+# 11/27/24 Agenda
+
+## When
+
+Wednesday, Nov 27 2024 from 7-8 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-check out deliverable 5 task assignments
+
+-schedule pair programming sessions
