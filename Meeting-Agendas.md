@@ -412,3 +412,19 @@ Wednesday, Nov 27 2024 from 7-8 pm over Team E Discord Voice Channel
 -check out deliverable 5 task assignments
 
 -schedule pair programming sessions
+
+***
+
+# 12/04/24 Agenda
+
+## When
+
+Wednesday, Dec 4 2024 from 7-8 pm over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-Feedback from Deliverable 4
+
+-Check-in for deliverable 5 progress
+
+-Record the video displaying the app working on everyone's machines?
