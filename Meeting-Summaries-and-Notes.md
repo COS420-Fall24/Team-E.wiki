@@ -731,3 +731,63 @@
 -continue work on deliverable 4
 
 -meet Sunday Nov 24 for scrum review
+
+***
+***
+
+# 11/24/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+-Sarah Turmel
+
+-Dean Hauser
+
+## Notes: 
+
+-Scrum review doc completed
+
+-no concerns
+
+## Next Steps: 
+
+-Meet Wednesday, Nov 27th for Deliverable 5 Scrum kickoff
+
+***
+***
+
+# 12/04/24 Meeting Notes
+
+## Attendees:
+
+-Brianna Gannett
+
+-Roisin Rumsey
+
+-Emily Scott
+
+-Sarah Turmel
+
+-Dean Hauser
+
+## Notes:
+
+-video displaying application working on all member's devices recorded
+
+-Emily and Dean will have a discussion on combining the code that they wrote for the task page
+
+-Emily and Roisin will meet together after the meeting until 9ish then with Dean for another hour or so
+
+-since usability testing is not required, do it if you want but don't stress
+
+-I, Brianna, will work on the extra credit test document
+
+## Next Steps: 
+
+-continue work on Deliverable 5
