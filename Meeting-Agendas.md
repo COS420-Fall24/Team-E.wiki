@@ -428,3 +428,15 @@ Wednesday, Dec 4 2024 from 7-8 pm over Team E Discord Voice Channel
 -Check-in for deliverable 5 progress
 
 -Record the video displaying the app working on everyone's machines?
+
+***
+
+# 12/07/24 Agenda
+
+## When
+
+Saturday, Dec 7 2024 at 11:00 am over Team E Discord Voice Channel
+
+## Things to Discuss:
+
+-deliverable 5 progress check-in
